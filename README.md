@@ -2,7 +2,7 @@
 
 Replication code and data for **"School Choice with Appeals"** by Claudia Cerrone, Yoan Hermstrüwer and Josué Ortega.
 
-📄 Paper: [arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX) · 📋 Pre-registration: [OSF](https://osf.io/q92de/)
+📄 Paper: [arXiv:2609.06865](https://arxiv.org/abs/2609.06865) · 📋 Pre-registration: [OSF](https://osf.io/q92de/)
 
 ## Quick start
 
@@ -92,7 +92,7 @@ The `.tex` fragments currently in `output/tables` are snapshots; Stata overwrite
   author = {Cerrone, Claudia and Hermstrüwer, Yoan and Ortega, Josué},
   title  = {School Choice with Appeals},
   year   = {2026},
-  note   = {arXiv:XXXX.XXXXX}
+  note   = {arXiv:2609.06865}
 }
 ```
 
